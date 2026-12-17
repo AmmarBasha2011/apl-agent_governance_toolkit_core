@@ -1,9 +1,9 @@
 {
-  "name": "agent_governance_toolkit_core",
+  "name": "agent_control_plane",
   "package": "agent-governance-toolkit-core",
   "version": "1.0.0",
-  "title": "مكتبة agent_governance_toolkit_core للغة APL",
-  "description": "مكتبة agent_governance_toolkit_core للغة APL. كلمات عربية للغة APL تلف حزمة agent_control_plane.",
+  "title": "مكتبة agent_control_plane للغة APL",
+  "description": "مكتبة agent_control_plane للغة APL. كلمات عربية للغة APL تلف حزمة agent_control_plane.",
   "entry": "agent_governance_toolkit_core_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",

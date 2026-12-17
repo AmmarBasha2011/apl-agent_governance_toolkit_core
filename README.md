@@ -1,11 +1,11 @@
-# مكتبة agent_governance_toolkit_core للغة APL
+# مكتبة agent_control_plane للغة APL
 
-مكتبة agent_governance_toolkit_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agent_control_plane`.
+مكتبة agent_control_plane للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agent_control_plane`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل agent_governance_toolkit_core
+عمار مكتبة تحميل agent_control_plane
 ```
 
 أو من داخل مشروعك:

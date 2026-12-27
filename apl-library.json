@@ -3,12 +3,13 @@
   "package": "agent-governance-toolkit-core",
   "version": "1.0.0",
   "title": "مكتبة agent_control_plane للغة APL",
-  "description": "مكتبة agent_control_plane للغة APL. كلمات عربية للغة APL تلف حزمة agent_control_plane.",
+  "description": "مكتبة agent_control_plane للغة APL. كلمات عربية للغة APL تلف حزمة agent_control_plane. agent_control_plane (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
   "entry": "agent_governance_toolkit_core_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "agent-governance-toolkit-core"
+    "agent-governance-toolkit-core",
+    "agent_control_plane"
   ],
   "libraries": [],
   "keywords": [

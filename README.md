@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة agent_control_plane للغة APL
 
 مكتبة agent_control_plane للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agent_control_plane`.
